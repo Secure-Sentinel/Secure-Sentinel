@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/berk-y%C4%B1ld%C4%B1r%C4%B1m-924287244/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://secure-sentinel.github.io"><img src="https://img.shields.io/badge/Web%20sitesi%20%2B%20canl%C4%B1%20SCADA%20demo-1F3A5F?style=flat-square" alt="Website"></a>
   <img src="https://img.shields.io/badge/Kocaeli%20%2F%20Istanbul-Türkiye-2EA44F?style=flat-square" alt="Location">
 </p>
 
@@ -23,6 +24,7 @@
 
 | Project | What it shows |
 |---|---|
+| [**secure-sentinel.github.io**](https://secure-sentinel.github.io) | Personal site with case studies and a live, browser-based SCADA production monitoring demo (48 machines, OEE, fault log) |
 | [**powerbi-portfolio**](https://github.com/Secure-Sentinel/powerbi-portfolio) | 4 manufacturing & sales reports: SCADA-style production monitoring, star schema, 130 DAX measures, `.pbip` version control, synthetic data generator |
 | [**secure-sentinel-toolkit**](https://github.com/Secure-Sentinel/secure-sentinel-toolkit) | Dependency-free CLI for auditing HTTP security headers |
 | [**private-browser-proxy**](https://github.com/Secure-Sentinel/private-browser-proxy) | Fail-closed browser extension + Ubuntu server automation for a self-hosted TLS proxy |
