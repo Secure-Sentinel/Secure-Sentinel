@@ -7,7 +7,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/berk-y%C4%B1ld%C4%B1r%C4%B1m-924287244/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://secure-sentinel.github.io"><img src="https://img.shields.io/badge/Web%20sitesi%20%2B%20canl%C4%B1%20SCADA%20demo-1F3A5F?style=flat-square" alt="Website"></a>
+  <a href="https://secure-sentinel.github.io"><img src="https://img.shields.io/badge/Website%20%2B%20live%20SCADA%20demo-1F3A5F?style=flat-square" alt="Website"></a>
   <img src="https://img.shields.io/badge/Kocaeli%20%2F%20Istanbul-Türkiye-2EA44F?style=flat-square" alt="Location">
 </p>
 
